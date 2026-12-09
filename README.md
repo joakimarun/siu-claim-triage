@@ -20,4 +20,5 @@ This dashboard helps auto insurance fraud investigators decide which incoming cl
 
 A single self-contained HTML file (HTML, CSS and JavaScript, with the data built in). Models were built in Python with scikit-learn. The dashboard was built with AI assistance (Claude), and every number was checked against the notebook outputs.
 
-Résumé sentence: This dashboard helps auto insurance fraud investigators decide which incoming claims to investigate first, using a cross-validated Random Forest risk score built on 15,420 real U.S. claims that catches 37.3% of fraud in the riskiest 10% of claims.
+## Résumé sentence
+This dashboard helps auto insurance fraud investigators decide which incoming claims to investigate first, using a cross-validated Random Forest risk score built on 15,420 real U.S. claims that catches 37.3% of fraud in the riskiest 10% of claims.
